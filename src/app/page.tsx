@@ -67,7 +67,7 @@ const products: Product[] = [
     name: "Brew Loyalty",
     tagline: "Digital punch cards for indie cafes.",
     status: "live",
-    href: "/brewloyalty",
+    href: "/loyalty",
     external: false,
     Icon: CoffeeIcon,
   },
