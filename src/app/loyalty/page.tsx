@@ -24,6 +24,8 @@ type Program = {
   blurb: string;
   badge: "Template" | "Live" | "Pilot preview" | "Demo";
   image: string;
+  /** Panel color behind the card picture, taken from the shop's own branding. */
+  panel: string;
   href: string;
   cta: string;
   extra?: { label: string; href: string };
@@ -39,6 +41,7 @@ const programs: Program[] = [
       "The starting point for every shop. We swap in your logo, colors, wording and reward so it looks like your paper card.",
     badge: "Template",
     image: "/loyalty/generic.jpg",
+    panel: "#bf5a38",
     href: "https://brew-loyalty-demo.vercel.app",
     cta: "Try the template",
   },
@@ -51,6 +54,7 @@ const programs: Program[] = [
       "Our first shop. Customers sign up at the counter and baristas add stamps from a shared phone.",
     badge: "Live",
     image: "/loyalty/odds.jpg",
+    panel: "#8a2420",
     href: "https://brew-loyalty-mvp.vercel.app",
     cta: "See the sign-up page",
   },
@@ -63,6 +67,7 @@ const programs: Program[] = [
       "A digital copy of Flora's paper card. The paper card keeps working alongside it.",
     badge: "Pilot preview",
     image: "/loyalty/flora.jpg",
+    panel: "#2b2a28",
     href: "https://brew-loyalty-mvp-git-forage-tenant-john-keans-projects.vercel.app/flora-forage",
     cta: "See the card",
   },
@@ -75,6 +80,7 @@ const programs: Program[] = [
       "Not just coffee. A redrawn copy of The Hop's paper club card, with a staff screen to punch and redeem.",
     badge: "Demo",
     image: "/loyalty/the-hop.jpg",
+    panel: "#7fbfa4",
     href: "https://brew-loyalty-mvp-git-the-hop-demo-john-keans-projects.vercel.app/the-hop",
     cta: "Try the demo",
     extra: {
@@ -113,14 +119,15 @@ function ProgramCard({ p }: { p: Program }) {
         href={p.href}
         target="_blank"
         rel="noopener noreferrer"
-        className="block border-b border-[#efe8dd]"
+        className="group flex items-center justify-center px-8 py-7"
+        style={{ background: p.panel }}
         aria-label={`Open the ${p.shop} card`}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
         <img
           src={p.image}
           alt={`${p.shop} ${p.card} sign-up screen`}
-          className="w-full h-auto block"
+          className="block w-[78%] max-w-[300px] h-auto rounded-xl shadow-[0_10px_30px_rgba(0,0,0,0.28)] ring-1 ring-black/10 transition-transform duration-200 group-hover:-translate-y-0.5"
           loading="lazy"
         />
       </a>
