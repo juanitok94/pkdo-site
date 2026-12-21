@@ -102,7 +102,9 @@ export default function LoyaltyShowcase() {
                 Want a card that looks like yours?
               </p>
               <p className="text-sm text-[#f5f0e8] opacity-60">
-                Bring your paper card and we&rsquo;ll build the digital copy.
+                We&rsquo;re taking a few pilot shops now, at $7 a month per
+                location. Bring your paper card and we&rsquo;ll build the digital
+                copy.
               </p>
             </div>
             <a
