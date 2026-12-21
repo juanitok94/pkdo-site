@@ -1,5 +1,9 @@
 import type { Metadata } from "next";
 import Link from "next/link";
+import { programs } from "@/lib/loyalty-programs";
+import { ProgramCard } from "@/components/ProgramCard";
+import { SiteNav } from "@/components/SiteNav";
+import { SiteFooter } from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
   title: "Brew Loyalty — Digital punch cards for local shops | Peachy Kean DevOps",
@@ -16,80 +20,6 @@ export const metadata: Metadata = {
   },
 };
 
-type Program = {
-  shop: string;
-  card: string;
-  where: string;
-  reward: string;
-  blurb: string;
-  badge: "Template" | "Live" | "Pilot preview" | "Demo";
-  image: string;
-  /** Panel color behind the card picture, taken from the shop's own branding. */
-  panel: string;
-  href: string;
-  cta: string;
-  extra?: { label: string; href: string };
-};
-
-const programs: Program[] = [
-  {
-    shop: "Odd's Cafe",
-    card: "Odds Perk Pass",
-    where: "West Asheville",
-    reward: "Buy 9 coffee or tea drinks, get the 10th free",
-    blurb:
-      "Our first shop. Customers sign up at the counter and baristas add stamps from a shared phone.",
-    badge: "Live",
-    image: "/loyalty/odds.jpg",
-    panel: "#8a2420",
-    href: "https://brew-loyalty-mvp.vercel.app",
-    cta: "See the sign-up page",
-  },
-  {
-    shop: "The Hop",
-    card: "Ice Cream Club",
-    where: "Asheville",
-    reward: "Free scoop after your 7th visit",
-    blurb:
-      "Not just coffee. A redrawn copy of The Hop's paper club card, with a staff screen to punch and redeem.",
-    badge: "Demo",
-    image: "/loyalty/the-hop.jpg",
-    panel: "#7fbfa4",
-    href: "https://brew-loyalty-mvp-git-the-hop-demo-john-keans-projects.vercel.app/the-hop",
-    cta: "Try the demo",
-    extra: {
-      label: "Staff screen",
-      href: "https://brew-loyalty-mvp-git-the-hop-demo-john-keans-projects.vercel.app/the-hop/staff",
-    },
-  },
-  {
-    shop: "Flora & Forage",
-    card: "Coffee/Tea Punch Card",
-    where: "Haywood Road, West Asheville",
-    reward: "Buy 9, get the 10th free",
-    blurb:
-      "A digital copy of Flora's paper card. The paper card keeps working alongside it.",
-    badge: "Pilot preview",
-    image: "/loyalty/flora.jpg",
-    panel: "#2b2a28",
-    href: "https://brew-loyalty-mvp-git-forage-tenant-john-keans-projects.vercel.app/flora-forage",
-    cta: "See the card",
-  },
-  {
-    shop: "Your shop here",
-    card: "White-label card",
-    where: "Any independent shop",
-    reward: "Buy 9, get the 10th free",
-    blurb:
-      "The starting point for every shop. We swap in your logo, colors, wording and reward so it looks like your paper card.",
-    badge: "Template",
-    image: "/loyalty/generic.jpg",
-    panel: "#bf5a38",
-    href: "https://brew-loyalty-demo.vercel.app",
-    cta: "Try the template",
-  },
-];
-
 const steps = [
   {
     title: "Customer signs up",
@@ -105,114 +35,11 @@ const steps = [
   },
 ];
 
-const badgeStyles: Record<Program["badge"], string> = {
-  Template: "text-[#3d3530] bg-[#ece8e2]",
-  Live: "text-green-700 bg-green-50",
-  "Pilot preview": "text-[#9a4628] bg-[#f6e3d9]",
-  Demo: "text-[#2f5d73] bg-[#e1edf2]",
-};
-
-function ProgramCard({ p }: { p: Program }) {
-  return (
-    <article className="flex flex-col rounded-2xl border border-[#e8e0d4] bg-white overflow-hidden h-full">
-      <a
-        href={p.href}
-        target="_blank"
-        rel="noopener noreferrer"
-        className="group flex items-center justify-center px-8 py-7"
-        style={{ background: p.panel }}
-        aria-label={`Open the ${p.shop} card`}
-      >
-        {/* eslint-disable-next-line @next/next/no-img-element */}
-        <img
-          src={p.image}
-          alt={`${p.shop} ${p.card} sign-up screen`}
-          className="block w-[78%] max-w-[300px] h-auto rounded-xl shadow-[0_10px_30px_rgba(0,0,0,0.28)] ring-1 ring-black/10 transition-transform duration-200 group-hover:-translate-y-0.5"
-          loading="lazy"
-        />
-      </a>
-      <div className="flex flex-col gap-3 p-5 flex-1">
-        <div className="flex items-center gap-2 flex-wrap">
-          <h3 className="font-semibold text-[#3d3530]">{p.shop}</h3>
-          <span
-            className={`text-[10px] font-medium px-2 py-0.5 rounded-full ${badgeStyles[p.badge]}`}
-          >
-            {p.badge}
-          </span>
-        </div>
-        <p className="text-xs uppercase tracking-[0.12em] text-[#bf5a38] font-semibold -mt-1">
-          {p.card} &middot; {p.where}
-        </p>
-        <p className="text-sm font-medium text-[#3d3530]">{p.reward}</p>
-        <p className="text-sm text-[#1a1410] opacity-65 leading-relaxed flex-1">
-          {p.blurb}
-        </p>
-        <div className="flex items-center gap-4 pt-1">
-          <a
-            href={p.href}
-            target="_blank"
-            rel="noopener noreferrer"
-            className="inline-flex items-center text-sm font-semibold px-4 py-2 rounded-full text-white hover:opacity-90 transition-opacity"
-            style={{ background: "#3d3530" }}
-          >
-            {p.cta}
-          </a>
-          {p.extra && (
-            <a
-              href={p.extra.href}
-              target="_blank"
-              rel="noopener noreferrer"
-              className="text-sm font-medium text-[#3d3530] underline underline-offset-4 hover:text-[#bf5a38]"
-            >
-              {p.extra.label}
-            </a>
-          )}
-        </div>
-      </div>
-    </article>
-  );
-}
 
 export default function LoyaltyShowcase() {
   return (
     <>
-      {/* ── Nav ─────────────────────────────────────── */}
-      <nav
-        className="sticky top-0 z-50 border-b border-[#e0d8cc]"
-        style={{ background: "#f5f0e8" }}
-      >
-        <div className="mx-auto max-w-[880px] px-5 h-14 flex items-center justify-between">
-          <Link href="/" aria-label="Peachy Kean DevOps home">
-            {/* eslint-disable-next-line @next/next/no-img-element */}
-            <img
-              src="/peachy-kean-logo.svg"
-              alt="Peachy Kean DevOps"
-              style={{ height: "40px", width: "auto" }}
-            />
-          </Link>
-          <div className="flex items-center gap-3 sm:gap-6">
-            <Link
-              href="/#products"
-              className="text-sm font-medium text-[#3d3530] hover:text-[#bf5a38] transition-colors"
-            >
-              Products
-            </Link>
-            <Link
-              href="/work"
-              className="text-sm font-medium text-[#3d3530] hover:text-[#bf5a38] transition-colors"
-            >
-              Work
-            </Link>
-            <a
-              href="mailto:john@peachykeandev.com?subject=Brew%20Loyalty%20for%20my%20shop"
-              className="text-sm font-semibold px-4 py-2 rounded-full text-white hover:opacity-90 transition-opacity"
-              style={{ background: "#bf5a38" }}
-            >
-              Get in touch
-            </a>
-          </div>
-        </div>
-      </nav>
+      <SiteNav contactSubject="Brew Loyalty for my shop" />
 
       <main>
         {/* ── Hero ────────────────────────────────────── */}
@@ -292,36 +119,25 @@ export default function LoyaltyShowcase() {
         <section className="mx-auto max-w-[880px] px-5 py-10">
           <p className="text-sm text-[#1a1410] opacity-65">
             Also from Peachy Kean:{" "}
-            <a
-              href="https://wavl-guide.vercel.app"
-              target="_blank"
-              rel="noopener noreferrer"
+            <Link
+              href="/products#analytics"
               className="font-medium text-[#3d3530] underline underline-offset-4 hover:text-[#bf5a38]"
             >
-              Haywood Hoppers
-            </a>
-            , the West Asheville coffee passport.
+              customer analytics
+            </Link>{" "}
+            and{" "}
+            <Link
+              href="/products#maps"
+              className="font-medium text-[#3d3530] underline underline-offset-4 hover:text-[#bf5a38]"
+            >
+              map apps
+            </Link>
+            , including Haywood Hoppers, the West Asheville coffee passport.
           </p>
         </section>
       </main>
 
-      {/* ── Footer ──────────────────────────────────── */}
-      <footer
-        className="border-t border-[#e0d8cc]"
-        style={{ background: "#f5f0e8" }}
-      >
-        <div className="mx-auto max-w-[880px] px-5 py-8">
-          <p className="text-xs text-[#1a1410] opacity-45 text-center">
-            &copy; 2026 Peachy Kean DevOps LLC &middot; Asheville, NC &middot;{" "}
-            <a
-              href="mailto:john@peachykeandev.com"
-              className="hover:text-[#bf5a38] hover:opacity-100 transition-colors"
-            >
-              john@peachykeandev.com
-            </a>
-          </p>
-        </div>
-      </footer>
+      <SiteFooter />
     </>
   );
 }
