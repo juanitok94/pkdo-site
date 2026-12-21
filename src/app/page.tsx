@@ -217,7 +217,7 @@ export default function Home() {
               <div className="flex sm:flex-col gap-8 sm:gap-6 flex-shrink-0">
                 <div>
                   <div className="text-3xl font-bold text-white leading-none">
-                    $19
+                    $7
                     <span className="text-base font-medium text-[#f5f0e8] opacity-60">
                       /mo
                     </span>
@@ -228,13 +228,10 @@ export default function Home() {
                 </div>
                 <div>
                   <div className="text-3xl font-bold text-white leading-none">
-                    28
-                    <span className="text-base font-medium text-[#f5f0e8] opacity-60 ml-0.5">
-                      days
-                    </span>
+                    Open
                   </div>
                   <div className="text-[10px] uppercase tracking-widest text-[#f5f0e8] opacity-50 mt-1.5">
-                    Free trial
+                    For pilot shops
                   </div>
                 </div>
               </div>

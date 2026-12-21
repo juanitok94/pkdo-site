@@ -51,9 +51,9 @@ export default function LoyaltyShowcase() {
             Your paper punch card, on your customers&rsquo; phones.
           </h1>
           <p className="text-lg text-[#1a1410] opacity-65 leading-relaxed max-w-[560px]">
-            No app to download and nothing new at the register. Each card
-            below was built for a local shop. Open one on your phone and try
-            it.
+            No app to download and nothing new at the register. It works for
+            cafes, scoop shops, salons and any business with regulars. Open a
+            card on your phone and try it.
           </p>
         </section>
 
@@ -102,7 +102,9 @@ export default function LoyaltyShowcase() {
                 Want a card that looks like yours?
               </p>
               <p className="text-sm text-[#f5f0e8] opacity-60">
-                Bring your paper card and we&rsquo;ll build the digital copy.
+                We&rsquo;re taking a few pilot shops now, at $7 a month per
+                location. Bring your paper card and we&rsquo;ll build the digital
+                copy.
               </p>
             </div>
             <a

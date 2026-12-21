@@ -136,13 +136,13 @@ export default function ProductsPage() {
             </h2>
             <p className={`${sectionIntro} mb-6`}>
               Customers scan a QR code at the counter and their card opens. Staff
-              add stamps from any phone. Each card below was built for a local
-              shop, so open one and try it.
+              add stamps from any phone. Open any card below on your phone and
+              try it.
             </p>
             <div className="flex gap-8 mb-8">
               <div>
                 <div className="text-2xl font-bold text-[#3d3530] leading-none">
-                  $19
+                  $7
                   <span className="text-sm font-medium opacity-60">/mo</span>
                 </div>
                 <div className="text-[10px] uppercase tracking-widest text-[#1a1410] opacity-50 mt-1.5">
@@ -151,11 +151,10 @@ export default function ProductsPage() {
               </div>
               <div>
                 <div className="text-2xl font-bold text-[#3d3530] leading-none">
-                  28
-                  <span className="text-sm font-medium opacity-60 ml-0.5">days</span>
+                  Open
                 </div>
                 <div className="text-[10px] uppercase tracking-widest text-[#1a1410] opacity-50 mt-1.5">
-                  Free trial
+                  For pilot shops
                 </div>
               </div>
             </div>
@@ -270,7 +269,7 @@ export default function ProductsPage() {
                 Want one for your shop?
               </p>
               <p className="text-sm text-[#f5f0e8] opacity-60">
-                Tell us what you have today and we&rsquo;ll show you what we&rsquo;d build.
+                We&rsquo;re taking a few pilot shops now. Tell us what you have today and we&rsquo;ll show you what we&rsquo;d build.
               </p>
             </div>
             <a
