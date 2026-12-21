@@ -98,7 +98,7 @@ export default function ProductsPage() {
 
       <main>
         {/* ── Hero ────────────────────────────────────── */}
-        <section className="mx-auto max-w-[880px] px-5 pt-14 pb-12 sm:pt-20 sm:pb-16">
+        <section className="mx-auto max-w-[880px] px-5 pt-8 pb-8 sm:pt-10 sm:pb-10">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#bf5a38] mb-5">
             Products
           </p>
@@ -128,7 +128,7 @@ export default function ProductsPage() {
         </section>
 
         {/* ── Loyalty ─────────────────────────────────── */}
-        <section id="loyalty" className="scroll-mt-14 py-12 sm:py-16 bg-[#ede8df]">
+        <section id="loyalty" className="scroll-mt-14 py-8 sm:py-10 bg-[#ede8df]">
           <div className="mx-auto max-w-[880px] px-5">
             <p className={sectionKicker}>Brew Loyalty</p>
             <h2 className={sectionTitle}>
@@ -184,7 +184,7 @@ export default function ProductsPage() {
         </section>
 
         {/* ── Analytics ───────────────────────────────── */}
-        <section id="analytics" className="scroll-mt-14 mx-auto max-w-[880px] px-5 py-12 sm:py-16">
+        <section id="analytics" className="scroll-mt-14 mx-auto max-w-[880px] px-5 py-8 sm:py-10">
           <p className={sectionKicker}>Analytics</p>
           <h2 className={sectionTitle}>Know your best customers. Bring them back.</h2>
           <p className={`${sectionIntro} mb-8`}>
@@ -243,16 +243,16 @@ export default function ProductsPage() {
         </section>
 
         {/* ── Map apps ────────────────────────────────── */}
-        <section id="maps" className="scroll-mt-14 py-12 sm:py-16 bg-[#ede8df]">
+        <section id="maps" className="scroll-mt-14 py-8 sm:py-10 bg-[#ede8df]">
           <div className="mx-auto max-w-[880px] px-5">
             <p className={sectionKicker}>Map apps</p>
             <h2 className={sectionTitle}>Put your street on the map.</h2>
-            <p className={`${sectionIntro} mb-10`}>
+            <p className={`${sectionIntro} mb-8`}>
               {mapAppCount} map apps we&rsquo;ve built, from neighborhood coffee
               passports to multi-state road trips. Open any of them on your
               phone.
             </p>
-            <div className="flex flex-col gap-12">
+            <div className="flex flex-col gap-10">
               {mapAppGroups.map((g) => (
                 <div key={g.id}>
                   <h3 className="text-sm font-bold text-[#3d3530] uppercase tracking-[0.08em] mb-1">
@@ -271,7 +271,7 @@ export default function ProductsPage() {
         </section>
 
         {/* ── CTA ─────────────────────────────────────── */}
-        <section className="py-14 sm:py-16" style={{ background: "#3d3530" }}>
+        <section className="py-8 sm:py-10" style={{ background: "#3d3530" }}>
           <div className="mx-auto max-w-[880px] px-5 flex flex-col sm:flex-row gap-6 sm:items-center sm:justify-between">
             <div>
               <p className="text-2xl font-semibold text-[#f5f0e8] leading-snug mb-2">

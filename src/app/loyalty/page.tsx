@@ -43,7 +43,7 @@ export default function LoyaltyShowcase() {
 
       <main>
         {/* ── Hero ────────────────────────────────────── */}
-        <section className="mx-auto max-w-[880px] px-5 pt-14 pb-14 sm:pt-20 sm:pb-16">
+        <section className="mx-auto max-w-[880px] px-5 pt-8 pb-8 sm:pt-10 sm:pb-10">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#bf5a38] mb-5">
             Brew Loyalty
           </p>
@@ -65,7 +65,7 @@ export default function LoyaltyShowcase() {
         </section>
 
         {/* ── Programs ────────────────────────────────── */}
-        <section id="programs" className="py-12 sm:py-16 bg-[#ede8df]">
+        <section id="programs" className="py-8 sm:py-10 bg-[#ede8df]">
           <div className="mx-auto max-w-[880px] px-5">
             <h2 className="text-sm font-bold text-[#3d3530] mb-6 uppercase tracking-[0.08em]">
               The cards
@@ -79,7 +79,7 @@ export default function LoyaltyShowcase() {
         </section>
 
         {/* ── How it works ────────────────────────────── */}
-        <section className="mx-auto max-w-[880px] px-5 py-14 sm:py-20">
+        <section className="mx-auto max-w-[880px] px-5 py-8 sm:py-10">
           <h2 className="text-sm font-bold text-[#3d3530] mb-8 uppercase tracking-[0.08em]">
             How it works at the counter
           </h2>
@@ -102,7 +102,7 @@ export default function LoyaltyShowcase() {
         </section>
 
         {/* ── CTA ─────────────────────────────────────── */}
-        <section className="py-14 sm:py-16" style={{ background: "#3d3530" }}>
+        <section className="py-8 sm:py-10" style={{ background: "#3d3530" }}>
           <div className="mx-auto max-w-[880px] px-5 flex flex-col sm:flex-row gap-6 sm:items-center sm:justify-between">
             <div>
               <p className="text-2xl font-semibold text-[#f5f0e8] leading-snug mb-2">
@@ -125,7 +125,7 @@ export default function LoyaltyShowcase() {
         </section>
 
         {/* ── Related ─────────────────────────────────── */}
-        <section className="mx-auto max-w-[880px] px-5 py-10">
+        <section className="mx-auto max-w-[880px] px-5 py-8">
           <p className="text-sm text-[#1a1410] opacity-65">
             Also from Peachy Kean:{" "}
             <Link

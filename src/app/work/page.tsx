@@ -17,7 +17,7 @@ export default function WorkPage() {
 
       <main>
         {/* ── Hero ────────────────────────────────────── */}
-        <section className="mx-auto max-w-[680px] px-5 pt-16 pb-14 sm:pt-24 sm:pb-20">
+        <section className="mx-auto max-w-[680px] px-5 pt-10 pb-8 sm:pt-14 sm:pb-10">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#bf5a38] mb-5">
             Selected Work
           </p>
@@ -29,7 +29,7 @@ export default function WorkPage() {
         </section>
 
         {/* ── Case Studies ────────────────────────────── */}
-        <section className="pb-20 sm:pb-28">
+        <section className="pb-12 sm:pb-16">
           <div className="mx-auto max-w-[680px] px-5 space-y-6">
             {CASE_STUDIES.map((study) => (
               <CaseStudyCard key={study.slug} study={study} />
