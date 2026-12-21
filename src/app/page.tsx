@@ -159,7 +159,7 @@ export default function Home() {
 
       <main>
         {/* ── Hero ────────────────────────────────────── */}
-        <section className="mx-auto max-w-[680px] px-5 pt-16 pb-20 sm:pt-24 sm:pb-28">
+        <section className="mx-auto max-w-[680px] px-5 pt-10 pb-12 sm:pt-14 sm:pb-16">
           <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#bf5a38] mb-5">
             West Asheville, NC
           </p>
@@ -180,7 +180,7 @@ export default function Home() {
         </section>
 
         {/* ── Products ────────────────────────────────── */}
-        <section id="products" className="py-14 sm:py-20 bg-[#ede8df]">
+        <section id="products" className="py-10 sm:py-12 bg-[#ede8df]">
           <div className="mx-auto max-w-[680px] px-5">
             <h2 className="text-xl font-bold text-[#3d3530] mb-6 uppercase tracking-[0.08em] text-sm">
               Products
@@ -202,7 +202,7 @@ export default function Home() {
         </section>
 
         {/* ── Proof ───────────────────────────────────── */}
-        <section className="py-14 sm:py-20" style={{ background: "#3d3530" }}>
+        <section className="py-10 sm:py-12" style={{ background: "#3d3530" }}>
           <div className="mx-auto max-w-[680px] px-5">
             <div className="flex flex-col sm:flex-row gap-10 sm:gap-14 sm:items-start">
               <div className="flex-1 min-w-0">
@@ -242,7 +242,7 @@ export default function Home() {
         {/* ── About ───────────────────────────────────── */}
         <section
           id="about"
-          className="mx-auto max-w-[680px] px-5 py-16 sm:py-24"
+          className="mx-auto max-w-[680px] px-5 py-10 sm:py-14"
         >
           <div className="flex flex-col sm:flex-row gap-10 sm:gap-16">
             <div className="flex-1 min-w-0">

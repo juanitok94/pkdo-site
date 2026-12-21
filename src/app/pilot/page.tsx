@@ -29,7 +29,7 @@ export default function PilotPage() {
   return (
     <>
       <SiteNav maxWidth={680} contactSubject="Brew Loyalty pilot" />
-      <main className="mx-auto max-w-[680px] px-5 pt-12 pb-16 sm:pt-20 sm:pb-24">
+      <main className="mx-auto max-w-[680px] px-5 pt-8 pb-12 sm:pt-10 sm:pb-14">
         <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#bf5a38] mb-4">
           Brew Loyalty pilot
         </p>
