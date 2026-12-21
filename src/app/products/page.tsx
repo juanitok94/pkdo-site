@@ -136,8 +136,8 @@ export default function ProductsPage() {
             </h2>
             <p className={`${sectionIntro} mb-6`}>
               Customers scan a QR code at the counter and their card opens. Staff
-              add stamps from any phone. Each card below was built for a local
-              shop, so open one and try it.
+              add stamps from any phone. Open any card below on your phone and
+              try it.
             </p>
             <div className="flex gap-8 mb-8">
               <div>

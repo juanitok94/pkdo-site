@@ -51,9 +51,9 @@ export default function LoyaltyShowcase() {
             Your paper punch card, on your customers&rsquo; phones.
           </h1>
           <p className="text-lg text-[#1a1410] opacity-65 leading-relaxed max-w-[560px]">
-            No app to download and nothing new at the register. Each card
-            below was built for a local shop. Open one on your phone and try
-            it.
+            No app to download and nothing new at the register. It works for
+            cafes, scoop shops, salons and any business with regulars. Open a
+            card on your phone and try it.
           </p>
         </section>
 

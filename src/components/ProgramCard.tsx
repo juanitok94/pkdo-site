@@ -5,6 +5,7 @@ const badgeStyles: Record<Program["badge"], string> = {
   Live: "text-green-700 bg-green-50",
   "Pilot preview": "text-[#9a4628] bg-[#f6e3d9]",
   Demo: "text-[#2f5d73] bg-[#e1edf2]",
+  Concept: "text-[#2f5d73] bg-[#e1edf2]",
 };
 
 export function ProgramCard({ p }: { p: Program }) {

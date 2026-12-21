@@ -5,7 +5,7 @@ export type Program = {
   where: string;
   reward: string;
   blurb: string;
-  badge: "Template" | "Live" | "Pilot preview" | "Demo";
+  badge: "Template" | "Live" | "Pilot preview" | "Demo" | "Concept";
   image: string;
   /** Panel color behind the card picture, taken from the shop's own branding. */
   panel: string;
@@ -29,21 +29,17 @@ export const programs: Program[] = [
     cta: "See the sign-up page",
   },
   {
-    shop: "The Hop",
-    card: "Ice Cream Club",
-    where: "Asheville",
-    reward: "Free scoop after your 7th visit",
+    shop: "Local ice cream parlor",
+    card: "Scoop Club",
+    where: "Concept for scoop shops",
+    reward: "Buy 7 scoops, get the 8th free",
     blurb:
-      "Not just coffee. A redrawn copy of The Hop's paper club card, with a staff screen to punch and redeem.",
-    badge: "Demo",
-    image: "/loyalty/the-hop.jpg",
-    panel: "#7fbfa4",
-    href: "https://brew-loyalty-mvp-git-the-hop-demo-john-keans-projects.vercel.app/the-hop",
-    cta: "Try the demo",
-    extra: {
-      label: "Staff screen",
-      href: "https://brew-loyalty-mvp-git-the-hop-demo-john-keans-projects.vercel.app/the-hop/staff",
-    },
+      "Not just coffee. Every scoop earns a punch, and the free one unlocks on the customer's phone.",
+    badge: "Concept",
+    image: "/loyalty/ice-cream.jpg",
+    panel: "#b3466b",
+    href: "https://brew-loyalty-demo.vercel.app",
+    cta: "Try a sample card",
   },
   {
     shop: "Flora & Forage",
@@ -57,6 +53,19 @@ export const programs: Program[] = [
     panel: "#2b2a28",
     href: "https://brew-loyalty-mvp-git-forage-tenant-john-keans-projects.vercel.app/flora-forage",
     cta: "See the card",
+  },
+  {
+    shop: "Neighborhood nail salon",
+    card: "Polish Pass",
+    where: "Concept for salons and spas",
+    reward: "Book 5 manicures, get the 6th free",
+    blurb:
+      "The same card works for appointments. Staff add a stamp at checkout, and regulars see their next free visit coming.",
+    badge: "Concept",
+    image: "/loyalty/nail-salon.jpg",
+    panel: "#9c3f63",
+    href: "https://brew-loyalty-demo.vercel.app",
+    cta: "Try a sample card",
   },
   {
     shop: "Your shop here",
