@@ -163,7 +163,15 @@ export default function ProductsPage() {
                 <ProgramCard key={p.shop} p={p} />
               ))}
             </div>
-            <p className="mt-6 text-sm text-[#1a1410] opacity-75">
+            <div className="mt-6 flex flex-wrap items-center gap-x-6 gap-y-3">
+              <Link
+                href="/pilot"
+                className="inline-flex items-center text-sm font-semibold px-6 py-3 rounded-full text-white hover:opacity-90 transition-opacity"
+                style={{ background: "#bf5a38" }}
+              >
+                Start a pilot
+              </Link>
+            <p className="text-sm text-[#1a1410] opacity-75">
               <Link
                 href="/loyalty"
                 className="font-semibold text-[#3d3530] underline underline-offset-4 hover:text-[#bf5a38]"
@@ -171,6 +179,7 @@ export default function ProductsPage() {
                 See how Brew Loyalty works at the counter
               </Link>
             </p>
+            </div>
           </div>
         </section>
 

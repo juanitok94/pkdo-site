@@ -55,6 +55,13 @@ export default function LoyaltyShowcase() {
             cafes, scoop shops, salons and any business with regulars. Open a
             card on your phone and try it.
           </p>
+          <Link
+            href="/pilot"
+            className="inline-flex items-center mt-8 text-sm font-semibold px-6 py-3 rounded-full text-white hover:opacity-90 transition-opacity"
+            style={{ background: "#bf5a38" }}
+          >
+            Start a pilot
+          </Link>
         </section>
 
         {/* ── Programs ────────────────────────────────── */}
@@ -107,13 +114,13 @@ export default function LoyaltyShowcase() {
                 copy.
               </p>
             </div>
-            <a
-              href="mailto:john@peachykeandev.com?subject=Brew%20Loyalty%20for%20my%20shop"
+            <Link
+              href="/pilot"
               className="inline-flex items-center justify-center text-sm font-semibold px-6 py-3 rounded-full text-white hover:opacity-90 transition-opacity flex-shrink-0"
               style={{ background: "#bf5a38" }}
             >
-              Get in touch
-            </a>
+              Start a pilot
+            </Link>
           </div>
         </section>
 
