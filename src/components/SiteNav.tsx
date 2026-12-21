@@ -45,11 +45,11 @@ export function SiteNav({
           <img
             src="/peachy-kean-logo.svg"
             alt="Peachy Kean DevOps"
-            className="h-[30px] sm:h-10 w-auto"
+            className="h-7 sm:h-10 w-auto"
           />
         </Link>
 
-        <div className="flex items-center gap-3 sm:gap-6">
+        <div className="flex items-center gap-2.5 sm:gap-6 whitespace-nowrap">
           {primary.map((l) => (
             <Link key={l.href} href={l.href} className={linkClass}>
               {l.short ? (
