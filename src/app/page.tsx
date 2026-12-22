@@ -217,7 +217,7 @@ export default function Home() {
               <div className="flex sm:flex-col gap-8 sm:gap-6 flex-shrink-0">
                 <div>
                   <div className="text-3xl font-bold text-white leading-none">
-                    $7
+                    $19
                     <span className="text-base font-medium text-[#f5f0e8] opacity-60">
                       /mo
                     </span>

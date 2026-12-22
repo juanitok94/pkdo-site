@@ -38,7 +38,7 @@ export default function PilotPage() {
         </h1>
         <p className="text-base sm:text-lg text-[#1a1410] opacity-65 leading-relaxed mb-6">
           We&rsquo;re taking a few pilot shops now. After the pilot, Brew Loyalty
-          is $7 a month per location.
+          is $19 a month per location.
         </p>
         <ul className="flex flex-col gap-2.5 mb-8">
           {points.map((p) => (

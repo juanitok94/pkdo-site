@@ -133,7 +133,7 @@ export const CASE_STUDIES: CaseStudy[] = [
       "Customer contact data captured at the counter (vs. zero on paper)",
       "Re-engagement now possible — you can reach the customer again",
       "No app-download friction; works in the browser",
-      "Productized at $7/mo per location, now open to pilot shops",
+      "Productized at $19/mo per location, now open to pilot shops",
     ],
     stack:
       "Next.js 15 · TypeScript · Tailwind 4 · Supabase · QR generation/scanning · PWA",

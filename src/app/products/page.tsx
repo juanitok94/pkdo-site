@@ -142,7 +142,7 @@ export default function ProductsPage() {
             <div className="flex gap-8 mb-8">
               <div>
                 <div className="text-2xl font-bold text-[#3d3530] leading-none">
-                  $7
+                  $19
                   <span className="text-sm font-medium opacity-60">/mo</span>
                 </div>
                 <div className="text-[10px] uppercase tracking-widest text-[#1a1410] opacity-50 mt-1.5">

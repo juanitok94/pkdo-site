@@ -51,6 +51,6 @@ System sans (no web font). One weight jump per level.
 - Founding shops: "We're looking for three founding shops in Asheville.
   Founding shops get setup done for them, including moving their paper stamps
   over on day one."
-- Price: "$7 a month per location."
+- Price: "$19 a month per location."
 - Don't promise anything not yet decided (price lock, stamp time, pilot
   length, never texting customers).

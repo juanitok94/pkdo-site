@@ -48,7 +48,7 @@ const SAMPLE_CARD = "https://brew-loyalty-demo.vercel.app";
 
 const proof = [
   "Live at Odd's Cafe, West Asheville",
-  "$7 a month per location",
+  "$19 a month per location",
   "No app for your customers",
 ];
 
@@ -97,7 +97,7 @@ const answers = [
   },
   {
     q: "What does it cost?",
-    a: "$7 a month per location.",
+    a: "$19 a month per location.",
   },
 ];
 
@@ -181,7 +181,7 @@ export default function LoyaltyShowcase() {
                 Become a founding shop
               </Link>
               <p className="text-sm text-[#1a1410]/65">
-                Then it&rsquo;s $7 a month per location.
+                Then it&rsquo;s $19 a month per location.
               </p>
             </div>
           </div>
