@@ -151,10 +151,10 @@ export default function ProductsPage() {
               </div>
               <div>
                 <div className="text-2xl font-bold text-[#3d3530] leading-none">
-                  Open
+                  28 days
                 </div>
                 <div className="text-[10px] uppercase tracking-widest text-[#1a1410] opacity-50 mt-1.5">
-                  For pilot shops
+                  Free trial
                 </div>
               </div>
             </div>
@@ -169,7 +169,7 @@ export default function ProductsPage() {
                 className="inline-flex items-center text-sm font-semibold px-6 py-3 rounded-full text-white hover:opacity-90 transition-opacity"
                 style={{ background: "#bf5a38" }}
               >
-                Start a pilot
+                Start a free trial
               </Link>
             <p className="text-sm text-[#1a1410] opacity-75">
               <Link
@@ -278,7 +278,7 @@ export default function ProductsPage() {
                 Want one for your shop?
               </p>
               <p className="text-sm text-[#f5f0e8] opacity-60">
-                We&rsquo;re taking a few pilot shops now. Tell us what you have today and we&rsquo;ll show you what we&rsquo;d build.
+                Try it free for 28 days, no card needed. Tell us what you have today and we&rsquo;ll show you what we&rsquo;d build.
               </p>
             </div>
             <a

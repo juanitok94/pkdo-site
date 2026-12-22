@@ -5,11 +5,11 @@ import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 
 export const metadata: Metadata = {
-  title: "Start a Brew Loyalty pilot | Peachy Kean DevOps",
+  title: "Start a Brew Loyalty free trial | Peachy Kean DevOps",
   description:
-    "Put your paper punch card on your customers' phones. Tell us about your shop to start a Brew Loyalty pilot.",
+    "Put your paper punch card on your customers' phones. Tell us about your shop to start a 28-day free trial.",
   openGraph: {
-    title: "Start a Brew Loyalty pilot",
+    title: "Start a Brew Loyalty free trial",
     description:
       "Your paper punch card, on your customers' phones. No app to download.",
     url: "https://peachykeandev.com/pilot",
@@ -28,16 +28,16 @@ const points = [
 export default function PilotPage() {
   return (
     <>
-      <SiteNav maxWidth={680} contactSubject="Brew Loyalty pilot" />
+      <SiteNav maxWidth={680} contactSubject="Brew Loyalty free trial" />
       <main className="mx-auto max-w-[680px] px-5 pt-8 pb-12 sm:pt-10 sm:pb-14">
         <p className="text-xs font-bold uppercase tracking-[0.18em] text-[#bf5a38] mb-4">
-          Brew Loyalty pilot
+          Brew Loyalty free trial
         </p>
         <h1 className="text-3xl sm:text-4xl font-bold text-[#3d3530] leading-[1.15] tracking-tight mb-4">
           Put your punch card on your customers&rsquo; phones.
         </h1>
         <p className="text-base sm:text-lg text-[#1a1410] opacity-65 leading-relaxed mb-6">
-          We&rsquo;re taking a few pilot shops now. After the pilot, Brew Loyalty
+          Try it free for 28 days, no card needed. After that, Brew Loyalty
           is $19 a month per location.
         </p>
         <ul className="flex flex-col gap-2.5 mb-8">

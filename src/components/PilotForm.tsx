@@ -39,9 +39,9 @@ export function PilotForm() {
       return;
     }
     setError("");
-    const subject = `Brew Loyalty pilot: ${shop.trim()}`;
+    const subject = `Brew Loyalty free trial: ${shop.trim()}`;
     const body = [
-      "Hi John, I'd like to start a Brew Loyalty pilot.",
+      "Hi John, I'd like to start a Brew Loyalty free trial.",
       "",
       `Shop: ${shop.trim()}`,
       `Kind of shop: ${kind}`,
@@ -96,7 +96,7 @@ export function PilotForm() {
         className="inline-flex items-center justify-center text-base font-semibold px-6 py-3.5 rounded-full text-white hover:opacity-90 transition-opacity"
         style={{ background: "#bf5a38" }}
       >
-        Start my pilot
+        Start my free trial
       </button>
 
       {sent ? (

@@ -228,10 +228,10 @@ export default function Home() {
                 </div>
                 <div>
                   <div className="text-3xl font-bold text-white leading-none">
-                    Open
+                    28 days
                   </div>
                   <div className="text-[10px] uppercase tracking-widest text-[#f5f0e8] opacity-50 mt-1.5">
-                    For pilot shops
+                    Free trial
                   </div>
                 </div>
               </div>

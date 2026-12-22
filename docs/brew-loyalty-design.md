@@ -52,5 +52,6 @@ System sans (no web font). One weight jump per level.
   Founding shops get setup done for them, including moving their paper stamps
   over on day one."
 - Price: "$19 a month per location."
+- Trial: "Free for 28 days, no card needed."
 - Don't promise anything not yet decided (price lock, stamp time, pilot
   length, never texting customers).
