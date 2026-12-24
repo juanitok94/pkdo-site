@@ -34,7 +34,7 @@ const walkthroughSteps = [
 const SAMPLE_CARD = "https://brew-loyalty-demo.vercel.app";
 
 const proof = [
-  "Live at Odd's Cafe, West Asheville",
+  "Seen at Odd's Cafe, Haywood Road, West Asheville",
   "28 days free, then $19 a month",
   "No app for your customers",
 ];
