@@ -20,13 +20,16 @@ export const metadata: Metadata = {
   }),
 };
 
-/**
- * Walkthrough clip for the "See it at the counter" section.
- * Drop the video in public/loyalty/ and set its path here, e.g.
- * "/loyalty/walkthrough.mp4". Leave null to show the placeholder.
- */
-const WALKTHROUGH_VIDEO: string | null = null;
-const WALKTHROUGH_POSTER: string | null = null;
+/** Barista-first walkthrough clip (portrait, 20 seconds, no sound). */
+const WALKTHROUGH_VIDEO = "/loyalty/walkthrough.mp4";
+const WALKTHROUGH_POSTER = "/loyalty/walkthrough.jpg";
+
+const walkthroughSteps = [
+  "The barista types the last 4 digits of the customer's number.",
+  "One tap adds a stamp, and a wrong tap is just as quick to undo.",
+  "The customer's card fills up on their phone.",
+  "New customers scan the counter QR code and sign up with no app.",
+];
 
 const SAMPLE_CARD = "https://brew-loyalty-demo.vercel.app";
 
@@ -174,31 +177,42 @@ export default function LoyaltyShowcase() {
         {/* ── Walkthrough ─────────────────────────────── */}
         <section id="walkthrough" className="mx-auto max-w-[880px] px-5 py-10 sm:py-14">
           <p className={`${eyebrow} mb-4`}>See it at the counter</p>
-          <h2 className={`${h2} mb-6`}>From QR scan to free drink.</h2>
-          {WALKTHROUGH_VIDEO ? (
-            <video
-              className="w-full rounded-2xl border border-[#e8e0d4] bg-[#3d3530]"
-              src={WALKTHROUGH_VIDEO}
-              poster={WALKTHROUGH_POSTER ?? undefined}
-              controls
-              playsInline
-              preload="metadata"
-            />
-          ) : (
-            <div className="aspect-video w-full rounded-2xl bg-[#3d3530] flex flex-col items-center justify-center text-center px-6">
-              <span className="w-14 h-14 rounded-full border-2 border-[#f5f0e8]/40 flex items-center justify-center mb-4" aria-hidden="true">
-                <svg width="18" height="20" viewBox="0 0 18 20"><path d="M3 2l13 8-13 8z" fill="#f5f0e8" fillOpacity="0.7" /></svg>
-              </span>
-              <p className="text-[#f5f0e8] font-semibold">Walkthrough video coming soon</p>
-              <p className="text-sm text-[#f5f0e8]/60 mt-1">
-                Until then,{" "}
-                <a href={SAMPLE_CARD} target="_blank" rel="noopener noreferrer" className="underline underline-offset-4 hover:text-white">
-                  open the sample card on your phone
-                </a>
-                .
-              </p>
+          <h2 className={`${h2} mb-8`}>From the barista&rsquo;s screen to the customer&rsquo;s phone.</h2>
+          <div className="grid grid-cols-1 md:grid-cols-[300px_1fr] gap-8 md:gap-12 items-center">
+            <div className="mx-auto w-full max-w-[300px] rounded-[28px] bg-[#bf5a38] p-2.5 shadow-[0_14px_34px_rgba(80,30,15,0.25)]">
+              <video
+                className="block w-full aspect-[9/16] rounded-[20px] bg-[#f5f0e8] object-cover"
+                src={WALKTHROUGH_VIDEO}
+                poster={WALKTHROUGH_POSTER}
+                autoPlay
+                muted
+                loop
+                playsInline
+                preload="metadata"
+                aria-label="A barista adds a stamp by typing the last 4 digits of a customer's number, then the customer's card fills up on their phone."
+              />
             </div>
-          )}
+            <div>
+              <ol className="flex flex-col gap-4">
+                {walkthroughSteps.map((t, i) => (
+                  <li key={t} className="flex gap-3 items-start">
+                    <span className="w-7 h-7 flex-shrink-0 rounded-full flex items-center justify-center text-xs font-bold text-white bg-[#bf5a38]">
+                      {i + 1}
+                    </span>
+                    <span className="text-base text-[#3d3530] leading-relaxed pt-0.5">{t}</span>
+                  </li>
+                ))}
+              </ol>
+              <a
+                href={SAMPLE_CARD}
+                target="_blank"
+                rel="noopener noreferrer"
+                className={`${secondaryBtn} mt-7`}
+              >
+                Try the sample card yourself
+              </a>
+            </div>
+          </div>
         </section>
 
         {/* ── How it works ────────────────────────────── */}
