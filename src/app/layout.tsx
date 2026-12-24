@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { linkPreview, SITE_URL } from "@/lib/link-preview";
 import Script from "next/script";
 import "./globals.css";
 
@@ -6,15 +7,14 @@ export const metadata: Metadata = {
   title: "Peachy Kean DevOps LLC — West Asheville, NC",
   description:
     "Simple, affordable digital tools for independent local businesses in Asheville, NC.",
-  openGraph: {
-    title: "Peachy Kean DevOps LLC",
+  metadataBase: new URL(SITE_URL),
+  ...linkPreview({
+    title: "Peachy Kean DevOps",
     description:
-      "Simple, affordable digital tools for the shops and organizations that make Asheville worth living in.",
-    url: "https://peachykeandev.com",
-    siteName: "Peachy Kean DevOps LLC",
-    locale: "en_US",
-    type: "website",
-  },
+      "Digital loyalty and data for the independent shops that make Asheville worth living in.",
+    path: "",
+    image: "home",
+  }),
 };
 
 export default function RootLayout({

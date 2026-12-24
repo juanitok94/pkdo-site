@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { linkPreview } from "@/lib/link-preview";
 import Link from "next/link";
 import { programs } from "@/lib/loyalty-programs";
 import { mapAppGroups, mapAppCount, type MapApp } from "@/lib/map-apps";
@@ -10,15 +11,13 @@ export const metadata: Metadata = {
   title: "Products — Loyalty, analytics and map apps | Peachy Kean DevOps",
   description:
     "Digital punch cards, customer analytics and neighborhood map apps, built for independent local businesses.",
-  openGraph: {
+  ...linkPreview({
     title: "Peachy Kean DevOps products",
     description:
       "Digital punch cards, customer analytics and neighborhood map apps for independent local businesses.",
-    url: "https://peachykeandev.com/products",
-    siteName: "Peachy Kean DevOps LLC",
-    locale: "en_US",
-    type: "website",
-  },
+    path: "/products",
+    image: "products",
+  }),
 };
 
 const BarChartIcon = () => (

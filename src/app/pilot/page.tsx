@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { linkPreview } from "@/lib/link-preview";
 import Link from "next/link";
 import { PilotForm } from "@/components/PilotForm";
 import { SiteNav } from "@/components/SiteNav";
@@ -8,15 +9,13 @@ export const metadata: Metadata = {
   title: "Start a Brew Loyalty free trial | Peachy Kean DevOps",
   description:
     "Put your paper punch card on your customers' phones. Tell us about your shop to start a 28-day free trial.",
-  openGraph: {
+  ...linkPreview({
     title: "Start a Brew Loyalty free trial",
     description:
-      "Your paper punch card, on your customers' phones. No app to download.",
-    url: "https://peachykeandev.com/pilot",
-    siteName: "Peachy Kean DevOps LLC",
-    locale: "en_US",
-    type: "website",
-  },
+      "Your paper punch card, on your customers' phones. No app to download. Free for 28 days, then $19 a month.",
+    path: "/pilot",
+    image: "loyalty",
+  }),
 };
 
 const points = [

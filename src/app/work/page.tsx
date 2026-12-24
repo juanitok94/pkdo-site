@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { linkPreview } from "@/lib/link-preview";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { CASE_STUDIES } from "@/lib/case-studies";
@@ -8,6 +9,13 @@ export const metadata: Metadata = {
   title: "Selected Work — Peachy Kean DevOps",
   description:
     "Six case studies in CRM automation, customer analytics, scheduling software, and digital loyalty — built for independent businesses in WNC.",
+  ...linkPreview({
+    title: "Selected work by Peachy Kean DevOps",
+    description:
+      "Case studies in CRM automation, customer analytics, scheduling software and digital loyalty for independent businesses in WNC.",
+    path: "/work",
+    image: "home",
+  }),
 };
 
 export default function WorkPage() {

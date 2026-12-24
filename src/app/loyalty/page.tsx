@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import { linkPreview } from "@/lib/link-preview";
 import Link from "next/link";
 import { programs } from "@/lib/loyalty-programs";
 import { ProgramCard } from "@/components/ProgramCard";
@@ -10,30 +11,13 @@ export const metadata: Metadata = {
   title: "Brew Loyalty — Digital punch cards for local shops | Peachy Kean DevOps",
   description:
     "Your paper punch card, on your customers' phones. See the Brew Loyalty cards built for Asheville shops and try each one.",
-  openGraph: {
+  ...linkPreview({
     title: "Brew Loyalty by Peachy Kean DevOps",
     description:
-      "Your paper punch card, on your customers' phones. No app to download.",
-    url: "https://peachykeandev.com/loyalty",
-    siteName: "Peachy Kean DevOps LLC",
-    locale: "en_US",
-    type: "website",
-    images: [
-      {
-        url: "https://peachykeandev.com/loyalty/og.png",
-        width: 1200,
-        height: 630,
-        alt: "Brew Loyalty digital punch card by Peachy Kean DevOps",
-      },
-    ],
-  },
-  twitter: {
-    card: "summary_large_image",
-    title: "Brew Loyalty by Peachy Kean DevOps",
-    description:
-      "Your paper punch card, on your customers' phones. No app to download.",
-    images: ["https://peachykeandev.com/loyalty/og.png"],
-  },
+      "Your paper punch card, on your customers' phones. No app to download. Free for 28 days, then $19 a month.",
+    path: "/loyalty",
+    image: "loyalty",
+  }),
 };
 
 /**
