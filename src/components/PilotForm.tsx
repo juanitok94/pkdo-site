@@ -1,6 +1,7 @@
 "use client";
 
 import { useState } from "react";
+import { track } from "@/lib/analytics";
 
 const KINDS = [
   "Coffee shop or cafe",
@@ -39,6 +40,8 @@ export function PilotForm() {
       return;
     }
     setError("");
+    // Kind of shop only. No names, phone numbers or emails go to analytics.
+    track("pilot_form_submit", { shop_kind: kind });
     const subject = `Brew Loyalty free trial: ${shop.trim()}`;
     const body = [
       "Hi John, I'd like to start a Brew Loyalty free trial.",

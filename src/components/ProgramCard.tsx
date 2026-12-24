@@ -17,6 +17,8 @@ export function ProgramCard({ p }: { p: Program }) {
         rel="noopener noreferrer"
         className="group flex items-center justify-center px-8 py-7"
         style={{ background: p.panel }}
+        data-track="program_card_click"
+        data-track-label={p.shop}
         aria-label={`Open the ${p.shop} card`}
       >
         {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -50,6 +52,8 @@ export function ProgramCard({ p }: { p: Program }) {
             rel="noopener noreferrer"
             className="inline-flex items-center text-sm font-semibold px-4 py-2 rounded-full text-white hover:opacity-90 transition-opacity"
             style={{ background: "#3d3530" }}
+            data-track="program_card_click"
+            data-track-label={p.shop}
           >
             {p.cta}
           </a>

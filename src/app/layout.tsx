@@ -1,6 +1,8 @@
 import type { Metadata } from "next";
 import { linkPreview, SITE_URL } from "@/lib/link-preview";
 import Script from "next/script";
+import { GA_ID } from "@/lib/analytics";
+import { AnalyticsEvents } from "@/components/AnalyticsEvents";
 import "./globals.css";
 
 export const metadata: Metadata = {
@@ -32,18 +34,23 @@ export default function RootLayout({
       </head>
       <body>
         {children}
-        <Script
-          src="https://www.googletagmanager.com/gtag/js?id=G-NE5WCVG5GT"
-          strategy="afterInteractive"
-        />
-        <Script id="google-analytics" strategy="afterInteractive">
-          {`
-            window.dataLayer = window.dataLayer || [];
-            function gtag(){dataLayer.push(arguments);}
-            gtag('js', new Date());
-            gtag('config', 'G-NE5WCVG5GT');
-          `}
-        </Script>
+        {GA_ID && (
+          <>
+            <Script
+              src={`https://www.googletagmanager.com/gtag/js?id=${GA_ID}`}
+              strategy="afterInteractive"
+            />
+            <Script id="google-analytics" strategy="afterInteractive">
+              {`
+                window.dataLayer = window.dataLayer || [];
+                function gtag(){dataLayer.push(arguments);}
+                gtag('js', new Date());
+                gtag('config', '${GA_ID}');
+              `}
+            </Script>
+            <AnalyticsEvents />
+          </>
+        )}
       </body>
     </html>
   );

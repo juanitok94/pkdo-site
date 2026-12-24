@@ -6,6 +6,7 @@ import { ProgramCard } from "@/components/ProgramCard";
 import { SiteNav } from "@/components/SiteNav";
 import { SiteFooter } from "@/components/SiteFooter";
 import { PunchCard } from "@/components/PunchCard";
+import { WalkthroughVideo } from "@/components/WalkthroughVideo";
 
 export const metadata: Metadata = {
   title: "Brew Loyalty — Digital punch cards for local shops | Peachy Kean DevOps",
@@ -117,10 +118,10 @@ export default function LoyaltyShowcase() {
                 for cafes, scoop shops, salons and any business with regulars.
               </p>
               <div className="flex flex-wrap gap-3 mt-7">
-                <Link href="/pilot" className={primaryBtn}>
+                <Link href="/pilot" data-track="founding_shop_click" data-track-label="hero" className={primaryBtn}>
                   Become a founding shop
                 </Link>
-                <a href={SAMPLE_CARD} target="_blank" rel="noopener noreferrer" className={secondaryBtn}>
+                <a href={SAMPLE_CARD} target="_blank" rel="noopener noreferrer" className={secondaryBtn} data-track="sample_card_click" data-track-label="hero">
                   Try a sample card
                 </a>
               </div>
@@ -164,7 +165,7 @@ export default function LoyaltyShowcase() {
               ))}
             </ul>
             <div className="flex flex-col sm:flex-row sm:items-center gap-4 mt-8">
-              <Link href="/pilot" className={primaryBtn}>
+              <Link href="/pilot" data-track="founding_shop_click" data-track-label="founding" className={primaryBtn}>
                 Become a founding shop
               </Link>
               <p className="text-sm text-[#1a1410]/65">
@@ -180,16 +181,10 @@ export default function LoyaltyShowcase() {
           <h2 className={`${h2} mb-8`}>From the barista&rsquo;s screen to the customer&rsquo;s phone.</h2>
           <div className="grid grid-cols-1 md:grid-cols-[300px_1fr] gap-8 md:gap-12 items-center">
             <div className="mx-auto w-full max-w-[300px] rounded-[28px] bg-[#bf5a38] p-2.5 shadow-[0_14px_34px_rgba(80,30,15,0.25)]">
-              <video
-                className="block w-full aspect-[9/16] rounded-[20px] bg-[#f5f0e8] object-cover"
+              <WalkthroughVideo
                 src={WALKTHROUGH_VIDEO}
                 poster={WALKTHROUGH_POSTER}
-                autoPlay
-                muted
-                loop
-                playsInline
-                preload="metadata"
-                aria-label="A barista adds a stamp by typing the last 4 digits of a customer's number, then the customer's card fills up on their phone."
+                label="A barista adds a stamp by typing the last 4 digits of a customer's number, then the customer's card fills up on their phone."
               />
             </div>
             <div>
@@ -208,6 +203,8 @@ export default function LoyaltyShowcase() {
                 target="_blank"
                 rel="noopener noreferrer"
                 className={`${secondaryBtn} mt-7`}
+                data-track="sample_card_click"
+                data-track-label="walkthrough"
               >
                 Try the sample card yourself
               </a>
@@ -292,7 +289,7 @@ export default function LoyaltyShowcase() {
                 with your stamps moved over on day one.
               </p>
             </div>
-            <Link href="/pilot" className={`${primaryBtn} flex-shrink-0`}>
+            <Link href="/pilot" data-track="founding_shop_click" data-track-label="bottom" className={`${primaryBtn} flex-shrink-0`}>
               Become a founding shop
             </Link>
           </div>
