@@ -21,10 +21,13 @@ const linkClass =
 export function SiteNav({
   maxWidth = 880,
   contactSubject,
+  accent = "#bf5a38",
 }: {
   maxWidth?: number;
   /** Optional subject line for the Get in touch email. */
   contactSubject?: string;
+  /** Background color of the Get in touch button. */
+  accent?: string;
 }) {
   const [open, setOpen] = useState(false);
   const mailto = contactSubject
@@ -70,7 +73,7 @@ export function SiteNav({
           <a
             href={mailto}
             className="hidden sm:inline-flex text-sm font-semibold px-4 py-2 rounded-full text-white hover:opacity-90 transition-opacity"
-            style={{ background: "#bf5a38" }}
+            style={{ background: accent }}
           >
             Get in touch
           </a>
@@ -134,7 +137,7 @@ export function SiteNav({
             <a
               href={mailto}
               className="self-start text-sm font-semibold px-4 py-2 rounded-full text-white"
-              style={{ background: "#bf5a38" }}
+              style={{ background: accent }}
             >
               Get in touch
             </a>

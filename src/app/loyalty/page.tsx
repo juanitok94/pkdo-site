@@ -89,19 +89,19 @@ const answers = [
 ];
 
 const eyebrow =
-  "text-xs font-bold uppercase tracking-[0.18em] text-[#bf5a38]";
+  "text-xs font-bold uppercase tracking-[0.18em] text-[#a85a14]";
 const h2 =
-  "text-[28px] sm:text-[32px] font-bold text-[#3d3530] leading-[1.15] tracking-tight";
-const body = "text-base sm:text-lg text-[#1a1410]/65 leading-relaxed";
+  "text-[28px] sm:text-[32px] font-bold text-[#16213a] leading-[1.15] tracking-tight";
+const body = "text-base sm:text-lg text-[#16213a]/65 leading-relaxed";
 const primaryBtn =
-  "inline-flex items-center justify-center text-sm font-semibold px-6 py-3 rounded-full text-white bg-[#bf5a38] hover:opacity-90 transition-opacity";
+  "inline-flex items-center justify-center text-sm font-semibold px-6 py-3 rounded-full text-white bg-[#1b2f54] hover:opacity-90 transition-opacity";
 const secondaryBtn =
-  "inline-flex items-center justify-center text-sm font-semibold px-6 py-3 rounded-full text-[#3d3530] border border-[#3d3530]/25 hover:border-[#3d3530] transition-colors";
+  "inline-flex items-center justify-center text-sm font-semibold px-6 py-3 rounded-full text-[#16213a] border border-[#16213a]/25 hover:border-[#16213a] transition-colors";
 
 export default function LoyaltyShowcase() {
   return (
     <>
-      <SiteNav contactSubject="Brew Loyalty for my shop" />
+      <SiteNav contactSubject="Brew Loyalty for my shop" accent="#1b2f54" />
 
       <main>
         {/* ── Hero ────────────────────────────────────── */}
@@ -109,7 +109,7 @@ export default function LoyaltyShowcase() {
           <div className="grid grid-cols-1 md:grid-cols-[1.15fr_0.85fr] gap-10 md:gap-12 items-center">
             <div>
               <p className={`${eyebrow} mb-5`}>Brew Loyalty</p>
-              <h1 className="text-4xl sm:text-5xl font-bold text-[#3d3530] leading-[1.1] tracking-tight mb-5">
+              <h1 className="text-4xl sm:text-5xl font-bold text-[#16213a] leading-[1.1] tracking-tight mb-5">
                 Your paper punch card, on your customers&rsquo; phones.
               </h1>
               <p className={`${body} max-w-[520px]`}>
@@ -126,8 +126,8 @@ export default function LoyaltyShowcase() {
               </div>
               <ul className="mt-7 flex flex-col sm:flex-row sm:flex-wrap gap-x-5 gap-y-2">
                 {proof.map((t) => (
-                  <li key={t} className="flex items-center gap-2 text-sm text-[#3d3530]">
-                    <span className="w-1.5 h-1.5 rounded-full bg-[#bf5a38]" aria-hidden="true" />
+                  <li key={t} className="flex items-center gap-2 text-sm text-[#16213a]">
+                    <span className="w-1.5 h-1.5 rounded-full bg-[#1b2f54]" aria-hidden="true" />
                     {t}
                   </li>
                 ))}
@@ -153,13 +153,13 @@ export default function LoyaltyShowcase() {
             <ul className="grid grid-cols-1 sm:grid-cols-3 gap-4">
               {foundingPerks.map((perk) => (
                 <li key={perk.title} className="rounded-2xl bg-white border border-[#e8e0d4] p-5">
-                  <span className="w-8 h-8 rounded-full bg-[#bf5a38] flex items-center justify-center mb-3" aria-hidden="true">
+                  <span className="w-8 h-8 rounded-full bg-[#1b2f54] flex items-center justify-center mb-3" aria-hidden="true">
                     <svg width="14" height="14" viewBox="0 0 16 16">
                       <path d="M3.5 8.5l3 3 6-7" fill="none" stroke="#fff" strokeWidth="2.4" strokeLinecap="round" strokeLinejoin="round" />
                     </svg>
                   </span>
-                  <p className="font-semibold text-[#3d3530] mb-1.5">{perk.title}</p>
-                  <p className="text-sm text-[#1a1410]/65 leading-relaxed">{perk.body}</p>
+                  <p className="font-semibold text-[#16213a] mb-1.5">{perk.title}</p>
+                  <p className="text-sm text-[#16213a]/65 leading-relaxed">{perk.body}</p>
                 </li>
               ))}
             </ul>
@@ -167,7 +167,7 @@ export default function LoyaltyShowcase() {
               <Link href="/pilot" className={primaryBtn}>
                 Become a founding shop
               </Link>
-              <p className="text-sm text-[#1a1410]/65">
+              <p className="text-sm text-[#16213a]/65">
                 Free for 28 days, no card needed. Then it&rsquo;s $19 a month per location.
               </p>
             </div>
@@ -179,7 +179,7 @@ export default function LoyaltyShowcase() {
           <p className={`${eyebrow} mb-4`}>See it at the counter</p>
           <h2 className={`${h2} mb-8`}>From the barista&rsquo;s screen to the customer&rsquo;s phone.</h2>
           <div className="grid grid-cols-1 md:grid-cols-[300px_1fr] gap-8 md:gap-12 items-center">
-            <div className="mx-auto w-full max-w-[300px] rounded-[28px] bg-[#bf5a38] p-2.5 shadow-[0_14px_34px_rgba(80,30,15,0.25)]">
+            <div className="mx-auto w-full max-w-[300px] rounded-[28px] bg-[#1b2f54] p-2.5 shadow-[0_14px_34px_rgba(10,20,45,0.3)]">
               <video
                 className="block w-full aspect-[9/16] rounded-[20px] bg-[#f5f0e8] object-cover"
                 src={WALKTHROUGH_VIDEO}
@@ -196,10 +196,10 @@ export default function LoyaltyShowcase() {
               <ol className="flex flex-col gap-4">
                 {walkthroughSteps.map((t, i) => (
                   <li key={t} className="flex gap-3 items-start">
-                    <span className="w-7 h-7 flex-shrink-0 rounded-full flex items-center justify-center text-xs font-bold text-white bg-[#bf5a38]">
+                    <span className="w-7 h-7 flex-shrink-0 rounded-full flex items-center justify-center text-xs font-bold text-white bg-[#1b2f54]">
                       {i + 1}
                     </span>
-                    <span className="text-base text-[#3d3530] leading-relaxed pt-0.5">{t}</span>
+                    <span className="text-base text-[#16213a] leading-relaxed pt-0.5">{t}</span>
                   </li>
                 ))}
               </ol>
@@ -217,17 +217,17 @@ export default function LoyaltyShowcase() {
 
         {/* ── How it works ────────────────────────────── */}
         <section className="mx-auto max-w-[880px] px-5 pb-10 sm:pb-14">
-          <h2 className="text-sm font-bold text-[#3d3530] mb-8 uppercase tracking-[0.08em]">
+          <h2 className="text-sm font-bold text-[#16213a] mb-8 uppercase tracking-[0.08em]">
             How it works at the counter
           </h2>
           <ol className="grid grid-cols-1 sm:grid-cols-3 gap-6">
             {steps.map((s, i) => (
               <li key={s.title} className="flex flex-col gap-2">
-                <span className="w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold text-white bg-[#bf5a38]">
+                <span className="w-8 h-8 rounded-full flex items-center justify-center text-sm font-bold text-white bg-[#1b2f54]">
                   {i + 1}
                 </span>
-                <span className="font-semibold text-[#3d3530]">{s.title}</span>
-                <span className="text-sm text-[#1a1410]/65 leading-relaxed">{s.body}</span>
+                <span className="font-semibold text-[#16213a]">{s.title}</span>
+                <span className="text-sm text-[#16213a]/65 leading-relaxed">{s.body}</span>
               </li>
             ))}
           </ol>
@@ -238,7 +238,7 @@ export default function LoyaltyShowcase() {
           <div className="mx-auto max-w-[880px] px-5">
             <p className={`${eyebrow} mb-4`}>The cards</p>
             <h2 className={`${h2} mb-2`}>Built for shops like yours.</h2>
-            <p className="text-sm text-[#1a1410]/65 mb-8">
+            <p className="text-sm text-[#16213a]/65 mb-8">
               Open any card on your phone and try it.
             </p>
             <div className="grid grid-cols-1 sm:grid-cols-2 gap-5">
@@ -253,13 +253,13 @@ export default function LoyaltyShowcase() {
         <section className="mx-auto max-w-[880px] px-5 py-10 sm:py-14">
           <figure className="max-w-[680px]">
             <svg width="36" height="28" viewBox="0 0 36 28" aria-hidden="true" className="mb-4">
-              <path d="M0 28V16C0 7 5 1.5 14 0l1.5 4C10 5.6 7.5 9 7.5 13H14v15H0zm20 0V16c0-9 5-14.5 14-16l1.5 4C30 5.6 27.5 9 27.5 13H34v15H20z" fill="#bf5a38" />
+              <path d="M0 28V16C0 7 5 1.5 14 0l1.5 4C10 5.6 7.5 9 7.5 13H14v15H0zm20 0V16c0-9 5-14.5 14-16l1.5 4C30 5.6 27.5 9 27.5 13H34v15H20z" fill="#1b2f54" />
             </svg>
-            <blockquote className="text-2xl sm:text-[28px] font-semibold text-[#3d3530] leading-snug">
+            <blockquote className="text-2xl sm:text-[28px] font-semibold text-[#16213a] leading-snug">
               For years I wished someone would find a way to bring all the small
               local shops together. Then John showed up.
             </blockquote>
-            <figcaption className="mt-4 text-sm text-[#1a1410]/65">
+            <figcaption className="mt-4 text-sm text-[#16213a]/65">
               Audrie Blomquist, Odd&rsquo;s Cafe, West Asheville
             </figcaption>
           </figure>
@@ -267,21 +267,21 @@ export default function LoyaltyShowcase() {
 
         {/* ── Straight answers ────────────────────────── */}
         <section className="mx-auto max-w-[880px] px-5 pb-10 sm:pb-14">
-          <h2 className="text-sm font-bold text-[#3d3530] mb-6 uppercase tracking-[0.08em]">
+          <h2 className="text-sm font-bold text-[#16213a] mb-6 uppercase tracking-[0.08em]">
             Straight answers
           </h2>
           <dl className="grid grid-cols-1 sm:grid-cols-2 gap-4">
             {answers.map((x) => (
               <div key={x.q} className="rounded-2xl border border-[#e8e0d4] bg-white p-5">
-                <dt className="font-semibold text-[#3d3530] mb-1.5">{x.q}</dt>
-                <dd className="text-sm text-[#1a1410]/65 leading-relaxed">{x.a}</dd>
+                <dt className="font-semibold text-[#16213a] mb-1.5">{x.q}</dt>
+                <dd className="text-sm text-[#16213a]/65 leading-relaxed">{x.a}</dd>
               </div>
             ))}
           </dl>
         </section>
 
         {/* ── CTA ─────────────────────────────────────── */}
-        <section className="py-10 sm:py-14 bg-[#3d3530]">
+        <section className="py-10 sm:py-14 bg-[#16213a]">
           <div className="mx-auto max-w-[880px] px-5 flex flex-col sm:flex-row gap-6 sm:items-center sm:justify-between">
             <div>
               <p className="text-2xl font-semibold text-[#f5f0e8] leading-snug mb-2">
@@ -292,7 +292,7 @@ export default function LoyaltyShowcase() {
                 with your stamps moved over on day one.
               </p>
             </div>
-            <Link href="/pilot" className={`${primaryBtn} flex-shrink-0`}>
+            <Link href="/pilot" className="inline-flex items-center justify-center text-sm font-semibold px-6 py-3 rounded-full text-[#16213a] bg-[#ef9d3c] hover:opacity-90 transition-opacity flex-shrink-0">
               Become a founding shop
             </Link>
           </div>
@@ -300,18 +300,18 @@ export default function LoyaltyShowcase() {
 
         {/* ── Related ─────────────────────────────────── */}
         <section className="mx-auto max-w-[880px] px-5 py-8">
-          <p className="text-sm text-[#1a1410]/65">
+          <p className="text-sm text-[#16213a]/65">
             Also from Peachy Kean:{" "}
             <Link
               href="/products#analytics"
-              className="font-medium text-[#3d3530] underline underline-offset-4 hover:text-[#bf5a38]"
+              className="font-medium text-[#16213a] underline underline-offset-4 hover:text-[#1b2f54]"
             >
               customer analytics
             </Link>{" "}
             and{" "}
             <Link
               href="/products#maps"
-              className="font-medium text-[#3d3530] underline underline-offset-4 hover:text-[#bf5a38]"
+              className="font-medium text-[#16213a] underline underline-offset-4 hover:text-[#1b2f54]"
             >
               map apps
             </Link>
