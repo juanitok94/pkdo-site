@@ -1,6 +1,7 @@
 /**
  * Map apps shown in the portfolio on /products.
  * Each was opened live on Dec 21, 2026 before it was listed.
+ * Old Pasadena, Westport and Little Rock demos opened live on Dec 25, 2026.
  * Left off for now: Bourbon Guide (no live link yet), Chapel Hill walkbook
  * (its live page shows the Boulder walkbook).
  */
@@ -90,6 +91,27 @@ export const mapAppGroups: MapAppGroup[] = [
         blurb: "A ten-stop art passport on Canyon Road's gallery mile.",
         href: "https://santafe-walkbook.vercel.app",
         badge: "Live",
+      },
+      {
+        name: "Old Pasadena Walkbook",
+        place: "Old Pasadena, Pasadena, CA",
+        blurb: "Ten stops through the alleys, galleries and side streets of Pasadena's original downtown.",
+        href: "https://old-pasadena-walkbook.vercel.app",
+        badge: "New",
+      },
+      {
+        name: "Downtown Westport Walkbook",
+        place: "Main Street, Westport, CT",
+        blurb: "Ten stops from the Saugatuck River to Main Street.",
+        href: "https://westport-walkbook.vercel.app",
+        badge: "New",
+      },
+      {
+        name: "Little Rock Walkbook",
+        place: "Downtown Little Rock, AR",
+        blurb: "Ten stops from the Old State House to the river rock that named the city.",
+        href: "https://little-rock-walkbook.vercel.app",
+        badge: "New",
       },
     ],
   },
